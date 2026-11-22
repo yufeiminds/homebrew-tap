@@ -1,30 +1,30 @@
 class Nameary < Formula
   desc "Find a name before you commit"
   homepage "https://github.com/yufeiminds/nameary"
-  version "0.1.1"
+  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
     on_arm do
-      url "https://github.com/yufeiminds/nameary/releases/download/v0.1.1/nameary_0.1.1_darwin_arm64.tar.gz"
-      sha256 "76d2ad4adf24c8bfc891e05010d2e949fd05a38683a2320652397f4955e46e2d"
+      url "https://github.com/yufeiminds/nameary/releases/download/v0.2.0/nameary_0.2.0_darwin_arm64.tar.gz"
+      sha256 "d35166f619a23eb05c9e38807f283fda7ec1d0f6213a68775ed5bbfeb94ecb6e"
     end
 
     on_intel do
-      url "https://github.com/yufeiminds/nameary/releases/download/v0.1.1/nameary_0.1.1_darwin_amd64.tar.gz"
-      sha256 "5885b36c5a7650e71a8004a689ca2f5b1a0242740ccf9afa90cc117512bf7d04"
+      url "https://github.com/yufeiminds/nameary/releases/download/v0.2.0/nameary_0.2.0_darwin_amd64.tar.gz"
+      sha256 "2205918e847ea1e7a5f6e56aa68da3e2df1287d0520447c90170105832c86bb9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yufeiminds/nameary/releases/download/v0.1.1/nameary_0.1.1_linux_arm64.tar.gz"
-      sha256 "17ab0a4d2051161e059d47b983a575a55f825d87f5971ecdcd658d236482eb5f"
+      url "https://github.com/yufeiminds/nameary/releases/download/v0.2.0/nameary_0.2.0_linux_arm64.tar.gz"
+      sha256 "7ba720d1696a3a5cc88b11aef9287bfc18806305d610849bb05cddd2a8f95f91"
     end
 
     on_intel do
-      url "https://github.com/yufeiminds/nameary/releases/download/v0.1.1/nameary_0.1.1_linux_amd64.tar.gz"
-      sha256 "c3bb4c5272feb611d34813bbc4cf32c36cc2ec85e3d2b47324ff24deed12ef7c"
+      url "https://github.com/yufeiminds/nameary/releases/download/v0.2.0/nameary_0.2.0_linux_amd64.tar.gz"
+      sha256 "7858d39931063f8406883b45ea91040861c80fa9e131b195670dce72c644b99d"
     end
   end
 
