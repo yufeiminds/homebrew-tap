@@ -1,7 +1,6 @@
 class Nameary < Formula
   desc "Find a name before you commit"
   homepage "https://github.com/yufeiminds/nameary"
-  version "0.2.0"
   license "Apache-2.0"
 
   on_macos do
